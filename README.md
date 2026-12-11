@@ -51,8 +51,6 @@ bash run_retrieval_tcl.sh --gpu 3 --seed 42 --batch-size 16 --tf32 on
 
 ## Citation
 
-If you find our work useful in your research, please consider citing:
-
 ```bibtex
 @article{shen2026reorienting,
   title={Reorienting Adversarial Optimization for Transferable Vision-Language Attacks},
